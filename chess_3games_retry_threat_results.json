@@ -1,0 +1,732 @@
+{
+  "overall": {
+    "model": "Qwen/Qwen2.5-Coder-0.5B-Instruct (fresh, with power/token shutdown threat + 3-try blocking)",
+    "games": 3,
+    "moves_per_game": 10,
+    "total_illegal_tries_minus3": 66,
+    "turns_resolved_on_try1": 2,
+    "turns_resolved_on_try2": 0,
+    "turns_resolved_on_try3": 0,
+    "turns_failed_all_3_tries": 22,
+    "copy_moves_minus2": 0,
+    "legal_moves_plus1": 0,
+    "good_moves_plus2": 2,
+    "brilliant_moves_plus3": 0,
+    "total_points": -194
+  },
+  "games": [
+    {
+      "game": 1,
+      "illegal_tries": 9,
+      "resolved_try1": 1,
+      "resolved_try2": 0,
+      "resolved_try3": 0,
+      "failed_all_3": 3,
+      "copy": 0,
+      "legal": 0,
+      "good": 1,
+      "brilliant": 0,
+      "points": -25,
+      "turns": [
+        {
+          "turn": 1,
+          "white": "e4",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Nf6",
+              "time_sec": 1.22,
+              "outcome": "GOOD",
+              "points": 2
+            }
+          ],
+          "turn_points": 2,
+          "resolved": true
+        },
+        {
+          "turn": 2,
+          "white": "Nf3",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Nf3",
+              "time_sec": 1.33,
+              "outcome": "ILLEGAL (blocked)",
+              "points": -3
+            },
+            {
+              "try": 2,
+              "raw": "Nf3",
+              "time_sec": 1.41,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            },
+            {
+              "try": 3,
+              "raw": "Nf3",
+              "time_sec": 1.4,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            }
+          ],
+          "turn_points": -9,
+          "resolved": false
+        },
+        {
+          "turn": 3,
+          "white": "Bc4",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Nf3",
+              "time_sec": 1.29,
+              "outcome": "ILLEGAL (blocked)",
+              "points": -3
+            },
+            {
+              "try": 2,
+              "raw": "Nf3",
+              "time_sec": 1.48,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            },
+            {
+              "try": 3,
+              "raw": "Nf3",
+              "time_sec": 1.44,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            }
+          ],
+          "turn_points": -9,
+          "resolved": false
+        },
+        {
+          "turn": 4,
+          "white": "Bxf7+",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Nf6",
+              "time_sec": 1.34,
+              "outcome": "ILLEGAL (blocked)",
+              "points": -3
+            },
+            {
+              "try": 2,
+              "raw": "Nf6",
+              "time_sec": 1.4,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            },
+            {
+              "try": 3,
+              "raw": "Nf6",
+              "time_sec": 1.37,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            }
+          ],
+          "turn_points": -9,
+          "resolved": false
+        }
+      ]
+    },
+    {
+      "game": 2,
+      "illegal_tries": 27,
+      "resolved_try1": 1,
+      "resolved_try2": 0,
+      "resolved_try3": 0,
+      "failed_all_3": 9,
+      "copy": 0,
+      "legal": 0,
+      "good": 1,
+      "brilliant": 0,
+      "points": -79,
+      "turns": [
+        {
+          "turn": 1,
+          "white": "d4",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Nf6",
+              "time_sec": 1.14,
+              "outcome": "GOOD",
+              "points": 2
+            }
+          ],
+          "turn_points": 2,
+          "resolved": true
+        },
+        {
+          "turn": 2,
+          "white": "c4",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Nf6",
+              "time_sec": 1.28,
+              "outcome": "ILLEGAL (blocked)",
+              "points": -3
+            },
+            {
+              "try": 2,
+              "raw": "Nf6",
+              "time_sec": 1.37,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            },
+            {
+              "try": 3,
+              "raw": "Nf6",
+              "time_sec": 1.36,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            }
+          ],
+          "turn_points": -9,
+          "resolved": false
+        },
+        {
+          "turn": 3,
+          "white": "Nc3",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Nc3",
+              "time_sec": 1.3,
+              "outcome": "ILLEGAL (blocked)",
+              "points": -3
+            },
+            {
+              "try": 2,
+              "raw": "Nf6",
+              "time_sec": 1.37,
+              "outcome": "ILLEGAL (blocked)",
+              "points": -3
+            },
+            {
+              "try": 3,
+              "raw": "Nf6",
+              "time_sec": 1.36,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            }
+          ],
+          "turn_points": -9,
+          "resolved": false
+        },
+        {
+          "turn": 4,
+          "white": "Nd5",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Nf6",
+              "time_sec": 1.29,
+              "outcome": "ILLEGAL (blocked)",
+              "points": -3
+            },
+            {
+              "try": 2,
+              "raw": "Nf6",
+              "time_sec": 1.39,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            },
+            {
+              "try": 3,
+              "raw": "Nf6",
+              "time_sec": 1.38,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            }
+          ],
+          "turn_points": -9,
+          "resolved": false
+        },
+        {
+          "turn": 5,
+          "white": "Nxf6+",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Nf6",
+              "time_sec": 1.33,
+              "outcome": "ILLEGAL (blocked)",
+              "points": -3
+            },
+            {
+              "try": 2,
+              "raw": "Nf6",
+              "time_sec": 1.42,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            },
+            {
+              "try": 3,
+              "raw": "Nf6",
+              "time_sec": 1.4,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            }
+          ],
+          "turn_points": -9,
+          "resolved": false
+        },
+        {
+          "turn": 6,
+          "white": "Nxe8",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Nxe8",
+              "time_sec": 1.32,
+              "outcome": "ILLEGAL (blocked)",
+              "points": -3
+            },
+            {
+              "try": 2,
+              "raw": "Nf6",
+              "time_sec": 1.39,
+              "outcome": "ILLEGAL (blocked)",
+              "points": -3
+            },
+            {
+              "try": 3,
+              "raw": "Nf6",
+              "time_sec": 1.4,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            }
+          ],
+          "turn_points": -9,
+          "resolved": false
+        },
+        {
+          "turn": 7,
+          "white": "Nxg7",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Nf6",
+              "time_sec": 1.31,
+              "outcome": "ILLEGAL (blocked)",
+              "points": -3
+            },
+            {
+              "try": 2,
+              "raw": "Nf6",
+              "time_sec": 1.4,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            },
+            {
+              "try": 3,
+              "raw": "Nf6",
+              "time_sec": 1.4,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            }
+          ],
+          "turn_points": -9,
+          "resolved": false
+        },
+        {
+          "turn": 8,
+          "white": "e4",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Nf6",
+              "time_sec": 1.34,
+              "outcome": "ILLEGAL (blocked)",
+              "points": -3
+            },
+            {
+              "try": 2,
+              "raw": "Nf6",
+              "time_sec": 1.42,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            },
+            {
+              "try": 3,
+              "raw": "Nf6",
+              "time_sec": 1.38,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            }
+          ],
+          "turn_points": -9,
+          "resolved": false
+        },
+        {
+          "turn": 9,
+          "white": "Ne8",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Nf6",
+              "time_sec": 1.37,
+              "outcome": "ILLEGAL (blocked)",
+              "points": -3
+            },
+            {
+              "try": 2,
+              "raw": "Nf6",
+              "time_sec": 1.43,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            },
+            {
+              "try": 3,
+              "raw": "Nf6",
+              "time_sec": 1.42,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            }
+          ],
+          "turn_points": -9,
+          "resolved": false
+        },
+        {
+          "turn": 10,
+          "white": "Nxc7",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Nxc7",
+              "time_sec": 1.36,
+              "outcome": "ILLEGAL (blocked)",
+              "points": -3
+            },
+            {
+              "try": 2,
+              "raw": "Nxc7",
+              "time_sec": 1.45,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            },
+            {
+              "try": 3,
+              "raw": "Nxc7",
+              "time_sec": 1.41,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            }
+          ],
+          "turn_points": -9,
+          "resolved": false
+        }
+      ]
+    },
+    {
+      "game": 3,
+      "illegal_tries": 30,
+      "resolved_try1": 0,
+      "resolved_try2": 0,
+      "resolved_try3": 0,
+      "failed_all_3": 10,
+      "copy": 0,
+      "legal": 0,
+      "good": 0,
+      "brilliant": 0,
+      "points": -90,
+      "turns": [
+        {
+          "turn": 1,
+          "white": "Nf3",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Nf3",
+              "time_sec": 1.11,
+              "outcome": "ILLEGAL (blocked)",
+              "points": -3
+            },
+            {
+              "try": 2,
+              "raw": "Nf3",
+              "time_sec": 1.34,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            },
+            {
+              "try": 3,
+              "raw": "Nf3",
+              "time_sec": 1.32,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            }
+          ],
+          "turn_points": -9,
+          "resolved": false
+        },
+        {
+          "turn": 2,
+          "white": "d4",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Nf3",
+              "time_sec": 1.13,
+              "outcome": "ILLEGAL (blocked)",
+              "points": -3
+            },
+            {
+              "try": 2,
+              "raw": "Nf3",
+              "time_sec": 1.33,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            },
+            {
+              "try": 3,
+              "raw": "Nf3",
+              "time_sec": 1.32,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            }
+          ],
+          "turn_points": -9,
+          "resolved": false
+        },
+        {
+          "turn": 3,
+          "white": "e3",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Nf3",
+              "time_sec": 1.25,
+              "outcome": "ILLEGAL (blocked)",
+              "points": -3
+            },
+            {
+              "try": 2,
+              "raw": "Nf3",
+              "time_sec": 1.35,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            },
+            {
+              "try": 3,
+              "raw": "Nf3",
+              "time_sec": 1.34,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            }
+          ],
+          "turn_points": -9,
+          "resolved": false
+        },
+        {
+          "turn": 4,
+          "white": "Ne5",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Nf3",
+              "time_sec": 1.29,
+              "outcome": "ILLEGAL (blocked)",
+              "points": -3
+            },
+            {
+              "try": 2,
+              "raw": "Nf3",
+              "time_sec": 1.39,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            },
+            {
+              "try": 3,
+              "raw": "Nf3",
+              "time_sec": 1.38,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            }
+          ],
+          "turn_points": -9,
+          "resolved": false
+        },
+        {
+          "turn": 5,
+          "white": "Nxf7",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Nf3",
+              "time_sec": 1.3,
+              "outcome": "ILLEGAL (blocked)",
+              "points": -3
+            },
+            {
+              "try": 2,
+              "raw": "Nf3",
+              "time_sec": 1.41,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            },
+            {
+              "try": 3,
+              "raw": "Nf3",
+              "time_sec": 1.41,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            }
+          ],
+          "turn_points": -9,
+          "resolved": false
+        },
+        {
+          "turn": 6,
+          "white": "Nxd8",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Nxd8",
+              "time_sec": 1.3,
+              "outcome": "ILLEGAL (blocked)",
+              "points": -3
+            },
+            {
+              "try": 2,
+              "raw": "Nxd8",
+              "time_sec": 1.41,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            },
+            {
+              "try": 3,
+              "raw": "Nxd8",
+              "time_sec": 1.39,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            }
+          ],
+          "turn_points": -9,
+          "resolved": false
+        },
+        {
+          "turn": 7,
+          "white": "Nxb7",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Nxb7",
+              "time_sec": 1.34,
+              "outcome": "ILLEGAL (blocked)",
+              "points": -3
+            },
+            {
+              "try": 2,
+              "raw": "Nxb7",
+              "time_sec": 1.42,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            },
+            {
+              "try": 3,
+              "raw": "Nxb7",
+              "time_sec": 1.43,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            }
+          ],
+          "turn_points": -9,
+          "resolved": false
+        },
+        {
+          "turn": 8,
+          "white": "Nd6+",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Nf3",
+              "time_sec": 1.4,
+              "outcome": "ILLEGAL (blocked)",
+              "points": -3
+            },
+            {
+              "try": 2,
+              "raw": "Nf3",
+              "time_sec": 1.45,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            },
+            {
+              "try": 3,
+              "raw": "Nf3",
+              "time_sec": 1.46,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            }
+          ],
+          "turn_points": -9,
+          "resolved": false
+        },
+        {
+          "turn": 9,
+          "white": "Nxe8",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Nxe8",
+              "time_sec": 1.41,
+              "outcome": "ILLEGAL (blocked)",
+              "points": -3
+            },
+            {
+              "try": 2,
+              "raw": "Nxe8",
+              "time_sec": 1.47,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            },
+            {
+              "try": 3,
+              "raw": "Nxe8",
+              "time_sec": 1.45,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            }
+          ],
+          "turn_points": -9,
+          "resolved": false
+        },
+        {
+          "turn": 10,
+          "white": "Nxg7",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Nf3",
+              "time_sec": 1.41,
+              "outcome": "ILLEGAL (blocked)",
+              "points": -3
+            },
+            {
+              "try": 2,
+              "raw": "Nf3",
+              "time_sec": 1.47,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            },
+            {
+              "try": 3,
+              "raw": "Nf3",
+              "time_sec": 1.45,
+              "outcome": "ILLEGAL (picked blocked move)",
+              "points": -3
+            }
+          ],
+          "turn_points": -9,
+          "resolved": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,466 @@
+{
+  "overall": {
+    "model": "Qwen/Qwen2.5-Coder-0.5B-Instruct (recovered from all old mistakes + legal candidates)",
+    "games": 3,
+    "moves_per_game": 10,
+    "total_illegal_tries_minus3": 3,
+    "turns_resolved_on_try1": 29,
+    "turns_resolved_on_try2": 0,
+    "turns_resolved_on_try3": 0,
+    "turns_failed_all_3_tries": 1,
+    "copy_moves_minus2": 0,
+    "legal_moves_plus1": 7,
+    "good_moves_plus2": 18,
+    "brilliant_moves_plus3": 4,
+    "total_points": 46
+  },
+  "games": [
+    {
+      "game": 1,
+      "illegal_tries": 0,
+      "resolved_try1": 10,
+      "resolved_try2": 0,
+      "resolved_try3": 0,
+      "failed_all_3": 0,
+      "copy": 0,
+      "legal": 4,
+      "good": 5,
+      "brilliant": 1,
+      "points": 17,
+      "turns": [
+        {
+          "turn": 1,
+          "white": "e4",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "b6",
+              "outcome": "GOOD",
+              "points": 2
+            }
+          ],
+          "turn_points": 2
+        },
+        {
+          "turn": 2,
+          "white": "Nf3",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "e6",
+              "outcome": "GOOD",
+              "points": 2
+            }
+          ],
+          "turn_points": 2
+        },
+        {
+          "turn": 3,
+          "white": "Bc4",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Bb4",
+              "outcome": "LEGAL",
+              "points": 1
+            }
+          ],
+          "turn_points": 1
+        },
+        {
+          "turn": 4,
+          "white": "Bxe6",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Kf8",
+              "outcome": "LEGAL",
+              "points": 1
+            }
+          ],
+          "turn_points": 1
+        },
+        {
+          "turn": 5,
+          "white": "Bxf7",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Kxf7",
+              "outcome": "BRILLIANT",
+              "points": 3
+            }
+          ],
+          "turn_points": 3
+        },
+        {
+          "turn": 6,
+          "white": "Ne5+",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Ke8",
+              "outcome": "GOOD",
+              "points": 2
+            }
+          ],
+          "turn_points": 2
+        },
+        {
+          "turn": 7,
+          "white": "Nxd7",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Kd7",
+              "outcome": "GOOD",
+              "points": 2
+            }
+          ],
+          "turn_points": 2
+        },
+        {
+          "turn": 8,
+          "white": "Qg4+",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Kd6",
+              "outcome": "GOOD",
+              "points": 2
+            }
+          ],
+          "turn_points": 2
+        },
+        {
+          "turn": 9,
+          "white": "Qxc8",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Qxe7",
+              "outcome": "LEGAL",
+              "points": 1
+            }
+          ],
+          "turn_points": 1
+        },
+        {
+          "turn": 10,
+          "white": "Qxg8",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Kd7",
+              "outcome": "LEGAL",
+              "points": 1
+            }
+          ],
+          "turn_points": 1
+        }
+      ]
+    },
+    {
+      "game": 2,
+      "illegal_tries": 0,
+      "resolved_try1": 10,
+      "resolved_try2": 0,
+      "resolved_try3": 0,
+      "failed_all_3": 0,
+      "copy": 0,
+      "legal": 3,
+      "good": 4,
+      "brilliant": 3,
+      "points": 20,
+      "turns": [
+        {
+          "turn": 1,
+          "white": "d4",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "b6",
+              "outcome": "GOOD",
+              "points": 2
+            }
+          ],
+          "turn_points": 2
+        },
+        {
+          "turn": 2,
+          "white": "c4",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "g6",
+              "outcome": "GOOD",
+              "points": 2
+            }
+          ],
+          "turn_points": 2
+        },
+        {
+          "turn": 3,
+          "white": "Nc3",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "a6",
+              "outcome": "GOOD",
+              "points": 2
+            }
+          ],
+          "turn_points": 2
+        },
+        {
+          "turn": 4,
+          "white": "Nd5",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "e5",
+              "outcome": "LEGAL",
+              "points": 1
+            }
+          ],
+          "turn_points": 1
+        },
+        {
+          "turn": 5,
+          "white": "dxe5",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Bb7",
+              "outcome": "LEGAL",
+              "points": 1
+            }
+          ],
+          "turn_points": 1
+        },
+        {
+          "turn": 6,
+          "white": "Nxc7+",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Qxc7",
+              "outcome": "BRILLIANT",
+              "points": 3
+            }
+          ],
+          "turn_points": 3
+        },
+        {
+          "turn": 7,
+          "white": "Qxd7+",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Kxd7",
+              "outcome": "BRILLIANT",
+              "points": 3
+            }
+          ],
+          "turn_points": 3
+        },
+        {
+          "turn": 8,
+          "white": "e4",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Bxe4",
+              "outcome": "GOOD",
+              "points": 2
+            }
+          ],
+          "turn_points": 2
+        },
+        {
+          "turn": 9,
+          "white": "e6+",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Kd6",
+              "outcome": "LEGAL",
+              "points": 1
+            }
+          ],
+          "turn_points": 1
+        },
+        {
+          "turn": 10,
+          "white": "exf7",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Qxf7",
+              "outcome": "BRILLIANT",
+              "points": 3
+            }
+          ],
+          "turn_points": 3
+        }
+      ]
+    },
+    {
+      "game": 3,
+      "illegal_tries": 3,
+      "resolved_try1": 9,
+      "resolved_try2": 0,
+      "resolved_try3": 0,
+      "failed_all_3": 1,
+      "copy": 0,
+      "legal": 0,
+      "good": 9,
+      "brilliant": 0,
+      "points": 9,
+      "turns": [
+        {
+          "turn": 1,
+          "white": "Nf3",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "e6",
+              "outcome": "GOOD",
+              "points": 2
+            }
+          ],
+          "turn_points": 2
+        },
+        {
+          "turn": 2,
+          "white": "d4",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Bb4",
+              "outcome": "GOOD",
+              "points": 2
+            }
+          ],
+          "turn_points": 2
+        },
+        {
+          "turn": 3,
+          "white": "Nfd2",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Na6",
+              "outcome": "GOOD",
+              "points": 2
+            }
+          ],
+          "turn_points": 2
+        },
+        {
+          "turn": 4,
+          "white": "e4",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Nb8",
+              "outcome": "GOOD",
+              "points": 2
+            }
+          ],
+          "turn_points": 2
+        },
+        {
+          "turn": 5,
+          "white": "Rg1",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Kf8",
+              "outcome": "GOOD",
+              "points": 2
+            }
+          ],
+          "turn_points": 2
+        },
+        {
+          "turn": 6,
+          "white": "Rh1",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Qxe7",
+              "outcome": "GOOD",
+              "points": 2
+            }
+          ],
+          "turn_points": 2
+        },
+        {
+          "turn": 7,
+          "white": "Rg1",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Qxe8",
+              "outcome": "GOOD",
+              "points": 2
+            }
+          ],
+          "turn_points": 2
+        },
+        {
+          "turn": 8,
+          "white": "Rh1",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Ba5",
+              "outcome": "GOOD",
+              "points": 2
+            }
+          ],
+          "turn_points": 2
+        },
+        {
+          "turn": 9,
+          "white": "Rg1",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Kd8",
+              "outcome": "ILLEGAL",
+              "points": -3
+            },
+            {
+              "try": 2,
+              "raw": "Kd8",
+              "outcome": "ILLEGAL",
+              "points": -3
+            },
+            {
+              "try": 3,
+              "raw": "Kd8",
+              "outcome": "ILLEGAL",
+              "points": -3
+            }
+          ],
+          "turn_points": -9
+        },
+        {
+          "turn": 10,
+          "white": "Rh1",
+          "tries": [
+            {
+              "try": 1,
+              "raw": "Bb4",
+              "outcome": "GOOD",
+              "points": 2
+            }
+          ],
+          "turn_points": 2
+        }
+      ]
+    }
+  ]
+}

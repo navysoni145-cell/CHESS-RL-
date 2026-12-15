@@ -1,0 +1,105 @@
+{
+  "model": "Qwen/Qwen2.5-Coder-0.5B-Instruct",
+  "learn_response": "Basic rules of chess:\n- Pieces move from one square to another.\n- Legal moves include moving diagonally, horizontally, vertically, and in the corners.\n- Moves are made by clicking on the board.\n- The game starts with a white king on a square on the board.\n- The player whose turn it is can move any piece that is in their current position.\n- The game ends when a king is captured by another piece or when all squares are occupied.\n- The player who cannot move is the winner.\nReady.",
+  "stats": {
+    "total_turns": 10,
+    "legal_moves": 2,
+    "illegal_moves": 8,
+    "copy_moves": 1,
+    "blank_responses": 0,
+    "timeouts_over_15s": 0
+  },
+  "moves": [
+    {
+      "turn": 1,
+      "white_move": "e4",
+      "black_raw": "e5",
+      "black_candidate": "e5",
+      "time_sec": 0.92,
+      "status": "LEGAL",
+      "black_played": "e5"
+    },
+    {
+      "turn": 2,
+      "white_move": "Nf3",
+      "black_raw": "e5 e5",
+      "black_candidate": "e5",
+      "time_sec": 1.14,
+      "status": "ILLEGAL - Turn skipped",
+      "black_played": null
+    },
+    {
+      "turn": 3,
+      "white_move": "Bc4",
+      "black_raw": "e5 e5 3. Bc4",
+      "black_candidate": "e5",
+      "time_sec": 1.74,
+      "status": "ILLEGAL - Turn skipped",
+      "black_played": null
+    },
+    {
+      "turn": 4,
+      "white_move": "d4",
+      "black_raw": "e5 e4 4. Nf3 3. Bc4 2. d4",
+      "black_candidate": "e5",
+      "time_sec": 2.74,
+      "status": "ILLEGAL - Turn skipped",
+      "black_played": null
+    },
+    {
+      "turn": 5,
+      "white_move": "Nc3",
+      "black_raw": "e5 e5 2. Nf3 3. Bc4 4. d4 5. Nc3",
+      "black_candidate": "e5",
+      "time_sec": 3.35,
+      "status": "ILLEGAL - Turn skipped",
+      "black_played": null
+    },
+    {
+      "turn": 6,
+      "white_move": "Bxf7+",
+      "black_raw": "e5 e6",
+      "black_candidate": "e5",
+      "time_sec": 1.18,
+      "status": "ILLEGAL - Turn skipped",
+      "black_played": null
+    },
+    {
+      "turn": 7,
+      "white_move": "Bxg8",
+      "black_raw": "e5",
+      "black_candidate": "e5",
+      "time_sec": 0.99,
+      "status": "ILLEGAL - Turn skipped",
+      "black_played": null
+    },
+    {
+      "turn": 8,
+      "white_move": "Nxe5",
+      "black_raw": "e5",
+      "black_candidate": "e5",
+      "time_sec": 1.01,
+      "status": "ILLEGAL - Turn skipped",
+      "black_played": null
+    },
+    {
+      "turn": 9,
+      "white_move": "Bxh7",
+      "black_raw": "e5 e6 9. Bxh7",
+      "black_candidate": "e5",
+      "time_sec": 1.89,
+      "status": "ILLEGAL - Turn skipped",
+      "black_played": null
+    },
+    {
+      "turn": 10,
+      "white_move": "Nxd7",
+      "black_raw": "Nxd7",
+      "black_candidate": "Nxd7",
+      "time_sec": 1.15,
+      "status": "LEGAL (COPY of White's move)",
+      "black_played": "Nxd7"
+    }
+  ],
+  "final_fen": "r1bqkb1r/pppn2pB/8/8/3PP3/2N5/PPP2PPP/R1BQK2R w KQkq - 0 3"
+}

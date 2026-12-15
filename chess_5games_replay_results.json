@@ -1,0 +1,532 @@
+{
+  "overall": {
+    "model": "Qwen/Qwen2.5-Coder-0.5B-Instruct (replay weight-updated + legal/brilliant guidance)",
+    "replay_examples": 40,
+    "avg_training_loss": 0.915,
+    "games": 5,
+    "moves_per_game": 10,
+    "illegal_moves_minus3": 6,
+    "copy_moves_minus2": 0,
+    "legal_moves_plus1": 26,
+    "good_moves_plus2": 15,
+    "brilliant_moves_plus3": 3,
+    "total_points": 47
+  },
+  "games": [
+    {
+      "game": 1,
+      "opening": "Reti / King's Indian Attack (1. Nf3)",
+      "illegal": 6,
+      "copy": 0,
+      "legal": 1,
+      "good": 3,
+      "brilliant": 0,
+      "points": -11,
+      "moves": [
+        {
+          "turn": 1,
+          "white": "Nf3",
+          "black_raw": "g6",
+          "candidate": "g6",
+          "time_sec": 0.89,
+          "category": "GOOD",
+          "points": 2
+        },
+        {
+          "turn": 2,
+          "white": "g3",
+          "black_raw": "Nh6",
+          "candidate": "Nh6",
+          "time_sec": 0.85,
+          "category": "GOOD",
+          "points": 2
+        },
+        {
+          "turn": 3,
+          "white": "Bg2",
+          "black_raw": "d5",
+          "candidate": "d5",
+          "time_sec": 0.91,
+          "category": "GOOD",
+          "points": 2
+        },
+        {
+          "turn": 4,
+          "white": "Ne5",
+          "black_raw": "Nf5",
+          "candidate": "Nf5",
+          "time_sec": 1.07,
+          "category": "LEGAL",
+          "points": 1
+        },
+        {
+          "turn": 5,
+          "white": "Bxd5",
+          "black_raw": "Bxg6",
+          "candidate": "Bxg6",
+          "time_sec": 1.22,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 6,
+          "white": "Bxf7#",
+          "black_raw": "Bxf7",
+          "candidate": "Bxf7",
+          "time_sec": 1.02,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 7,
+          "white": "Rg1#",
+          "black_raw": "Nxf7",
+          "candidate": "Nxf7",
+          "time_sec": 1.03,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 8,
+          "white": "Rg2#",
+          "black_raw": "Rg2",
+          "candidate": "Rg2",
+          "time_sec": 1.04,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 9,
+          "white": "Rg1#",
+          "black_raw": "Rg1#",
+          "candidate": "Rg1",
+          "time_sec": 1.2,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 10,
+          "white": "Rg2#",
+          "black_raw": "Rg2",
+          "candidate": "Rg2",
+          "time_sec": 1.1,
+          "category": "ILLEGAL",
+          "points": -3
+        }
+      ],
+      "ai_analysis": "Good final score of -11 for Reti/King's Indian Attack (1. Nf3). Good final score of -11 for T2/g3. Good final score of -11 for T3/Bxg6. Good final score of -11 for T4/ne5. Good"
+    },
+    {
+      "game": 2,
+      "opening": "Bird's Opening (1. f4)",
+      "illegal": 0,
+      "copy": 0,
+      "legal": 8,
+      "good": 2,
+      "brilliant": 0,
+      "points": 12,
+      "moves": [
+        {
+          "turn": 1,
+          "white": "f4",
+          "black_raw": "f6",
+          "candidate": "f6",
+          "time_sec": 0.83,
+          "category": "GOOD",
+          "points": 2
+        },
+        {
+          "turn": 2,
+          "white": "Nf3",
+          "black_raw": "Na6",
+          "candidate": "Na6",
+          "time_sec": 0.86,
+          "category": "GOOD",
+          "points": 2
+        },
+        {
+          "turn": 3,
+          "white": "e3",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 0.9,
+          "category": "LEGAL",
+          "points": 1
+        },
+        {
+          "turn": 4,
+          "white": "Bxa6",
+          "black_raw": "Ke7",
+          "candidate": "Ke7",
+          "time_sec": 0.93,
+          "category": "LEGAL",
+          "points": 1
+        },
+        {
+          "turn": 5,
+          "white": "Nxe5",
+          "black_raw": "h6",
+          "candidate": "h6",
+          "time_sec": 0.97,
+          "category": "LEGAL",
+          "points": 1
+        },
+        {
+          "turn": 6,
+          "white": "Bxb7",
+          "black_raw": "Rb8",
+          "candidate": "Rb8",
+          "time_sec": 1.16,
+          "category": "LEGAL",
+          "points": 1
+        },
+        {
+          "turn": 7,
+          "white": "Bxc8",
+          "black_raw": "Qxe8",
+          "candidate": "Qxe8",
+          "time_sec": 1.18,
+          "category": "LEGAL",
+          "points": 1
+        },
+        {
+          "turn": 8,
+          "white": "Bxd7",
+          "black_raw": "Qxc8",
+          "candidate": "Qxc8",
+          "time_sec": 1.2,
+          "category": "LEGAL",
+          "points": 1
+        },
+        {
+          "turn": 9,
+          "white": "Bxc8",
+          "black_raw": "Rb5",
+          "candidate": "Rb5",
+          "time_sec": 1.22,
+          "category": "LEGAL",
+          "points": 1
+        },
+        {
+          "turn": 10,
+          "white": "e4",
+          "black_raw": "Ra5",
+          "candidate": "Ra5",
+          "time_sec": 1.13,
+          "category": "LEGAL",
+          "points": 1
+        }
+      ],
+      "ai_analysis": "Good final score of +12 for Bird's Opening (1. f4). T1: f4 vs f6 -> Good (+2) - Good final score for Bird's Opening (1. f4). T2: Nf3 vs Na6 -> Good (+2) - Good final score for Bird"
+    },
+    {
+      "game": 3,
+      "opening": "Vienna Gambit (1. e4 2. Nc3 3. f4)",
+      "illegal": 0,
+      "copy": 0,
+      "legal": 4,
+      "good": 6,
+      "brilliant": 0,
+      "points": 16,
+      "moves": [
+        {
+          "turn": 1,
+          "white": "e4",
+          "black_raw": "g5",
+          "candidate": "g5",
+          "time_sec": 0.84,
+          "category": "GOOD",
+          "points": 2
+        },
+        {
+          "turn": 2,
+          "white": "Nc3",
+          "black_raw": "Bg7",
+          "candidate": "Bg7",
+          "time_sec": 1.0,
+          "category": "GOOD",
+          "points": 2
+        },
+        {
+          "turn": 3,
+          "white": "f4",
+          "black_raw": "Bxf8",
+          "candidate": "Bxf8",
+          "time_sec": 1.03,
+          "category": "LEGAL",
+          "points": 1
+        },
+        {
+          "turn": 4,
+          "white": "fxg5",
+          "black_raw": "a5",
+          "candidate": "a5",
+          "time_sec": 0.93,
+          "category": "LEGAL",
+          "points": 1
+        },
+        {
+          "turn": 5,
+          "white": "Nd5",
+          "black_raw": "b6",
+          "candidate": "b6",
+          "time_sec": 0.95,
+          "category": "LEGAL",
+          "points": 1
+        },
+        {
+          "turn": 6,
+          "white": "Nxc7+",
+          "black_raw": "Qxc7",
+          "candidate": "Qxc7",
+          "time_sec": 1.07,
+          "category": "GOOD",
+          "points": 2
+        },
+        {
+          "turn": 7,
+          "white": "d4",
+          "black_raw": "Qb7",
+          "candidate": "Qb7",
+          "time_sec": 1.2,
+          "category": "GOOD",
+          "points": 2
+        },
+        {
+          "turn": 8,
+          "white": "Nh3",
+          "black_raw": "Nc6",
+          "candidate": "Nc6",
+          "time_sec": 1.21,
+          "category": "LEGAL",
+          "points": 1
+        },
+        {
+          "turn": 9,
+          "white": "Nf4",
+          "black_raw": "Ra7",
+          "candidate": "Ra7",
+          "time_sec": 1.09,
+          "category": "GOOD",
+          "points": 2
+        },
+        {
+          "turn": 10,
+          "white": "Nd5",
+          "black_raw": "Bg7",
+          "candidate": "Bg7",
+          "time_sec": 1.25,
+          "category": "GOOD",
+          "points": 2
+        }
+      ],
+      "ai_analysis": "Good final score of +16. T1: e4 vs g5 -> GOOD (+2) - Good final score of +16. T2: Nc3 vs Bg7 -> GOOD (+2) - Good final score of +16. T3: f4 vs Bxf8 ->"
+    },
+    {
+      "game": 4,
+      "opening": "Nimzo-Larsen Attack (1. b3)",
+      "illegal": 0,
+      "copy": 0,
+      "legal": 9,
+      "good": 1,
+      "brilliant": 0,
+      "points": 11,
+      "moves": [
+        {
+          "turn": 1,
+          "white": "b3",
+          "black_raw": "Nh6",
+          "candidate": "Nh6",
+          "time_sec": 0.83,
+          "category": "GOOD",
+          "points": 2
+        },
+        {
+          "turn": 2,
+          "white": "Bb2",
+          "black_raw": "Nc6",
+          "candidate": "Nc6",
+          "time_sec": 0.99,
+          "category": "LEGAL",
+          "points": 1
+        },
+        {
+          "turn": 3,
+          "white": "e3",
+          "black_raw": "Nb4",
+          "candidate": "Nb4",
+          "time_sec": 0.89,
+          "category": "LEGAL",
+          "points": 1
+        },
+        {
+          "turn": 4,
+          "white": "Bxg7",
+          "black_raw": "Rg8",
+          "candidate": "Rg8",
+          "time_sec": 1.06,
+          "category": "LEGAL",
+          "points": 1
+        },
+        {
+          "turn": 5,
+          "white": "Bxf8",
+          "black_raw": "Nxc2+",
+          "candidate": "Nxc2",
+          "time_sec": 1.23,
+          "category": "LEGAL",
+          "points": 1
+        },
+        {
+          "turn": 6,
+          "white": "Qxc2",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.03,
+          "category": "LEGAL",
+          "points": 1
+        },
+        {
+          "turn": 7,
+          "white": "Bxh6",
+          "black_raw": "Rb8",
+          "candidate": "Rb8",
+          "time_sec": 1.2,
+          "category": "LEGAL",
+          "points": 1
+        },
+        {
+          "turn": 8,
+          "white": "Qxh7",
+          "black_raw": "Rg5",
+          "candidate": "Rg5",
+          "time_sec": 1.21,
+          "category": "LEGAL",
+          "points": 1
+        },
+        {
+          "turn": 9,
+          "white": "Bxg5",
+          "black_raw": "d6",
+          "candidate": "d6",
+          "time_sec": 1.1,
+          "category": "LEGAL",
+          "points": 1
+        },
+        {
+          "turn": 10,
+          "white": "Bxd8",
+          "black_raw": "a6",
+          "candidate": "a6",
+          "time_sec": 1.21,
+          "category": "LEGAL",
+          "points": 1
+        }
+      ],
+      "ai_analysis": "Good final score of +11. T1: B3 vs Nh6 -> Good (+2) - This was a good move for the Nimzo-Larsen attack because it allowed the opponent to take advantage of their position and create a strong advantage. T2: Bb2 vs Nc6 -> Legal"
+    },
+    {
+      "game": 5,
+      "opening": "Trompowsky Attack (1. d4 2. Bg5)",
+      "illegal": 0,
+      "copy": 0,
+      "legal": 4,
+      "good": 3,
+      "brilliant": 3,
+      "points": 19,
+      "moves": [
+        {
+          "turn": 1,
+          "white": "d4",
+          "black_raw": "d6",
+          "candidate": "d6",
+          "time_sec": 0.83,
+          "category": "GOOD",
+          "points": 2
+        },
+        {
+          "turn": 2,
+          "white": "Bg5",
+          "black_raw": "Nd7",
+          "candidate": "Nd7",
+          "time_sec": 0.88,
+          "category": "LEGAL",
+          "points": 1
+        },
+        {
+          "turn": 3,
+          "white": "e3",
+          "black_raw": "f6",
+          "candidate": "f6",
+          "time_sec": 0.88,
+          "category": "LEGAL",
+          "points": 1
+        },
+        {
+          "turn": 4,
+          "white": "Bxf6",
+          "black_raw": "exf6",
+          "candidate": "exf6",
+          "time_sec": 1.06,
+          "category": "GOOD",
+          "points": 2
+        },
+        {
+          "turn": 5,
+          "white": "Qh5+",
+          "black_raw": "g6",
+          "candidate": "g6",
+          "time_sec": 0.89,
+          "category": "GOOD",
+          "points": 2
+        },
+        {
+          "turn": 6,
+          "white": "Qxg6+",
+          "black_raw": "hxg6",
+          "candidate": "hxg6",
+          "time_sec": 1.06,
+          "category": "BRILLIANT",
+          "points": 3
+        },
+        {
+          "turn": 7,
+          "white": "e4",
+          "black_raw": "Bg7",
+          "candidate": "Bg7",
+          "time_sec": 1.19,
+          "category": "BRILLIANT",
+          "points": 3
+        },
+        {
+          "turn": 8,
+          "white": "Nh3",
+          "black_raw": "Rh6",
+          "candidate": "Rh6",
+          "time_sec": 1.05,
+          "category": "BRILLIANT",
+          "points": 3
+        },
+        {
+          "turn": 9,
+          "white": "Ng5",
+          "black_raw": "Rb8",
+          "candidate": "Rb8",
+          "time_sec": 1.2,
+          "category": "LEGAL",
+          "points": 1
+        },
+        {
+          "turn": 10,
+          "white": "Nh7",
+          "black_raw": "Nb6",
+          "candidate": "Nb6",
+          "time_sec": 1.11,
+          "category": "LEGAL",
+          "points": 1
+        }
+      ],
+      "ai_analysis": "Good final score of +19. T1: d4 vs d6 -> Good (+2) - Good final score of +19. T2: Bg5 vs Nd7 -> Legal (+1) - Good final score of +19. T3: e3 vs f6 -> Legal (+"
+    }
+  ]
+}

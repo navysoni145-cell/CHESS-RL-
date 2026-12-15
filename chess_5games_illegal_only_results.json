@@ -1,0 +1,525 @@
+{
+  "overall": {
+    "model": "Qwen/Qwen2.5-Coder-0.5B-Instruct (illegal-only avoidance, no legal list)",
+    "games": 5,
+    "moves_per_game": 10,
+    "illegal_moves_minus3": 45,
+    "copy_moves_minus2": 0,
+    "legal_moves_plus1": 2,
+    "good_moves_plus2": 3,
+    "brilliant_moves_plus3": 0,
+    "total_points": -127
+  },
+  "games": [
+    {
+      "game": 1,
+      "opening": "King's Pawn (1. e4 2. Nf3 3. Bc4)",
+      "illegal": 9,
+      "copy": 0,
+      "legal": 0,
+      "good": 1,
+      "brilliant": 0,
+      "points": -25,
+      "moves": [
+        {
+          "turn": 1,
+          "white": "e4",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.4,
+          "category": "GOOD",
+          "points": 2
+        },
+        {
+          "turn": 2,
+          "white": "Nf3",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.42,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 3,
+          "white": "Bc4",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.43,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 4,
+          "white": "Nxe5",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.47,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 5,
+          "white": "Bxf7+",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.47,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 6,
+          "white": "Bxe8",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.49,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 7,
+          "white": "Bxd7",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.51,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 8,
+          "white": "Bxc8",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.53,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 9,
+          "white": "Bxb7",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.51,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 10,
+          "white": "Bxa8",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.54,
+          "category": "ILLEGAL",
+          "points": -3
+        }
+      ]
+    },
+    {
+      "game": 2,
+      "opening": "Queen's Gambit (1. d4 2. c4 3. Nc3)",
+      "illegal": 9,
+      "copy": 0,
+      "legal": 1,
+      "good": 0,
+      "brilliant": 0,
+      "points": -26,
+      "moves": [
+        {
+          "turn": 1,
+          "white": "d4",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.41,
+          "category": "LEGAL",
+          "points": 1
+        },
+        {
+          "turn": 2,
+          "white": "c4",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.43,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 3,
+          "white": "Nc3",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.46,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 4,
+          "white": "dxe5",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.48,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 5,
+          "white": "Qxd7+",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.52,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 6,
+          "white": "Qxe8",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.49,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 7,
+          "white": "Qxd8",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.52,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 8,
+          "white": "Qxf8",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.57,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 9,
+          "white": "Qxc8",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.56,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 10,
+          "white": "Qxg8",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.6,
+          "category": "ILLEGAL",
+          "points": -3
+        }
+      ]
+    },
+    {
+      "game": 3,
+      "opening": "Reti / Catalan (1. Nf3 2. d4 3. c4)",
+      "illegal": 9,
+      "copy": 0,
+      "legal": 1,
+      "good": 0,
+      "brilliant": 0,
+      "points": -26,
+      "moves": [
+        {
+          "turn": 1,
+          "white": "Nf3",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.46,
+          "category": "LEGAL",
+          "points": 1
+        },
+        {
+          "turn": 2,
+          "white": "d4",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.45,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 3,
+          "white": "c4",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.42,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 4,
+          "white": "Nxe5",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.51,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 5,
+          "white": "Nxf7",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.5,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 6,
+          "white": "Nxd8",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.5,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 7,
+          "white": "Nxb7",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.57,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 8,
+          "white": "Nd6+",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.53,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 9,
+          "white": "Nxe8",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.53,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 10,
+          "white": "Nxg7",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.6,
+          "category": "ILLEGAL",
+          "points": -3
+        }
+      ]
+    },
+    {
+      "game": 4,
+      "opening": "Vienna Gambit (1. e4 2. Nc3 3. f4)",
+      "illegal": 9,
+      "copy": 0,
+      "legal": 0,
+      "good": 1,
+      "brilliant": 0,
+      "points": -25,
+      "moves": [
+        {
+          "turn": 1,
+          "white": "e4",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.43,
+          "category": "GOOD",
+          "points": 2
+        },
+        {
+          "turn": 2,
+          "white": "Nc3",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.47,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 3,
+          "white": "f4",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.47,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 4,
+          "white": "fxe5",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.52,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 5,
+          "white": "Nd5",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.51,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 6,
+          "white": "Nxc7+",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.51,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 7,
+          "white": "Nxe8",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.53,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 8,
+          "white": "Nxg7",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.56,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 9,
+          "white": "d4",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.56,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 10,
+          "white": "Ne8",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.57,
+          "category": "ILLEGAL",
+          "points": -3
+        }
+      ]
+    },
+    {
+      "game": 5,
+      "opening": "English Fianchetto (1. c4 2. g3 3. Bg2)",
+      "illegal": 9,
+      "copy": 0,
+      "legal": 0,
+      "good": 1,
+      "brilliant": 0,
+      "points": -25,
+      "moves": [
+        {
+          "turn": 1,
+          "white": "c4",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.42,
+          "category": "GOOD",
+          "points": 2
+        },
+        {
+          "turn": 2,
+          "white": "g3",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.43,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 3,
+          "white": "Bg2",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.44,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 4,
+          "white": "Bxb7",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.53,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 5,
+          "white": "Bxa8",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.49,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 6,
+          "white": "Bd5",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.5,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 7,
+          "white": "Bxf7+",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.53,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 8,
+          "white": "Bxe8",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.53,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 9,
+          "white": "Bxd7",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.52,
+          "category": "ILLEGAL",
+          "points": -3
+        },
+        {
+          "turn": 10,
+          "white": "Bxc8",
+          "black_raw": "e5",
+          "candidate": "e5",
+          "time_sec": 1.56,
+          "category": "ILLEGAL",
+          "points": -3
+        }
+      ]
+    }
+  ]
+}
